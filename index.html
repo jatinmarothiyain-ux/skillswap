@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f2ec" />
+    <meta name="description" content="SkillSwap — trade what you know for what you want to learn." />
+    <title>SkillSwap — Learn together</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="skill-atmosphere" aria-hidden="true">
+      <span class="skill-glyph glyph-code"><svg viewBox="0 0 48 48"><path d="m17 13-11 11 11 11M31 13l11 11-11 11M28 8l-8 32" /></svg></span>
+      <span class="skill-glyph glyph-pencil"><svg viewBox="0 0 48 48"><path d="m10 33 2-9L31 5l12 12-19 19-9 2 2-5M28 8l12 12M12 24l12 12" /></svg></span>
+      <span class="skill-glyph glyph-book"><svg viewBox="0 0 48 48"><path d="M24 12c-5-5-12-5-18-3v27c6-2 13-2 18 3m0-27c5-5 12-5 18-3v27c-6-2-13-2-18 3m0-27v27" /></svg></span>
+      <span class="skill-glyph glyph-bulb"><svg viewBox="0 0 48 48"><path d="M16 29c-3-3-5-7-5-11a13 13 0 1 1 26 0c0 4-2 8-5 11l-2 4H18l-2-4ZM19 38h10m-8 5h6M20 18l4 4 5-7" /></svg></span>
+      <span class="skill-glyph glyph-spark"><svg viewBox="0 0 48 48"><path d="M24 5 28 19l14 5-14 4-4 15-4-15-14-4 14-5 4-14Z" /></svg></span>
+    </div>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="#marketplace" aria-label="SkillSwap home"><span class="brand-mark">S</span><span>skill<span class="brand-light">swap</span><small>LEARN. TEACH. REPEAT.</small></span></a>
+        <div class="side-label">YOUR SPACE</div>
+        <nav class="navigation" aria-label="Main navigation">
+          <button class="nav-item active" data-view="marketplace"><span>⌕</span> Marketplace</button>
+          <button class="nav-item" data-view="wallet"><span>◉</span> Credit wallet</button>
+          <button class="nav-item" data-view="sessions"><span>▤</span> My sessions</button>
+          <button class="nav-item" data-view="mentor"><span>✳</span> Mentor desk</button>
+        </nav>
+        <div class="sidebar-bottom"><div class="help-mark">↗</div><strong>Good things are<br />better when shared.</strong><p>Trade time, grow together.</p><span class="roll-pill">ROLL NO. 2601040096</span></div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar"><div class="breadcrumbs">SKILLSWAP <span>/</span> <b id="crumb">MARKETPLACE</b></div><span class="top-roll">ROLL NO. <strong>2601040096</strong></span><div class="top-actions"><span class="sync-status" id="sync-status"><i></i> Saved on this device</span><label class="member-switch"><span>VIEW AS</span><select id="member-select" aria-label="Switch demo member"></select></label><button class="avatar" id="avatar" aria-label="Current member">J</button></div></header>
+        <div class="page" id="page"></div>
+        <footer class="footer"><span>SkillSwap · A peer-powered learning community</span><span>COLLEGE CT EXAM PROJECT <b>·</b> 2601040096</span></footer>
+      </main>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <dialog id="modal" class="modal"></dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
